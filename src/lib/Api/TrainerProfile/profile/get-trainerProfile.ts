@@ -2,7 +2,7 @@ import axiosInstance from "@/lib/Axios/axiosInstance";
 import { useQuery } from "@tanstack/react-query";
 
 async function getTrainer(id: number) {
-  const res = await axiosInstance.get(`/api/trainers/${id}`);
+  const res = await axiosInstance.get(`/Api/trainers/${id}`);
   return res.data;
 }
 
