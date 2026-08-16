@@ -33,17 +33,17 @@ const queryClient = new QueryClient();
 
 function App() {
   const routers = createBrowserRouter([
-    {path : "" , element : <AppProtectedRoute> <Home/> </AppProtectedRoute> , children : [
-      {index : true , element : <AppProtectedRoute> <Home/> </AppProtectedRoute> } , 
-      {path : "packages" , element : <AppProtectedRoute> <Packages/> </AppProtectedRoute> } ,
-      {path : "trainers" , element : <AppProtectedRoute> <Trainers/> </AppProtectedRoute> } ,
-      {path : "classes" , element : <AppProtectedRoute> <Classes/> </AppProtectedRoute> } ,
-      {path : "contact" , element : <AppProtectedRoute> <Contact/> </AppProtectedRoute> } ,
-      {path : "booking/:packageId" , element : <AppProtectedRoute> <Booking/> </AppProtectedRoute> } ,
-      {path : "profile" , element : <AppProtectedRoute> <UserProfile/> </AppProtectedRoute> } ,
-      {path : "notifications" , element : <AppProtectedRoute> <Notifications/> </AppProtectedRoute> } ,
-      {path : "trainers/:id" , element : <AppProtectedRoute> <TrainerProfile/> </AppProtectedRoute> } ,
-      {path : "complete-profile" , element : <AppProtectedRoute><CompleteProfile/></AppProtectedRoute> } ,
+    {path : "" , element : <MainLayout /> , children : [
+      {index : true , element :  <Home/> } , 
+      {path : "packages" , element :<Packages/>  } ,
+      {path : "trainers" , element :  <Trainers/>  } ,
+      {path : "classes" , element :  <Classes/>  } ,
+      {path : "contact" , element :  <Contact/> } ,
+      {path : "booking/:packageId" , element :  <Booking/>  } ,
+      {path : "profile" , element : <UserProfile/>  } ,
+      {path : "notifications" , element :  <Notifications/>  } ,
+      {path : "trainers/:id" , element :  <TrainerProfile/>  } ,
+      {path : "complete-profile" , element : <CompleteProfile/> } ,
       {path : "*" , element : <AppProtectedRoute><NotFoundPage /></AppProtectedRoute> }
     ]} ,
     {path : "" , element : <AuthenticationLayout /> , children : [
