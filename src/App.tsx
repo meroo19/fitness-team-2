@@ -33,7 +33,7 @@ const queryClient = new QueryClient();
 
 function App() {
   const routers = createBrowserRouter([
-    {path : "" , element : <MainLayout /> , children : [
+    {path : "" , element : <AppProtectedRoute> <Home/> </AppProtectedRoute> , children : [
       {index : true , element : <AppProtectedRoute> <Home/> </AppProtectedRoute> } , 
       {path : "packages" , element : <AppProtectedRoute> <Packages/> </AppProtectedRoute> } ,
       {path : "trainers" , element : <AppProtectedRoute> <Trainers/> </AppProtectedRoute> } ,
